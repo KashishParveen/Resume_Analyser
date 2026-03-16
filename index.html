@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Resume Analyser</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Resume Analyser</h1>
+
+  <section class="panel" id="resume-input-panel">
+    <label for="resumeContent"><strong>Paste or type your resume text:</strong></label>
+    <textarea id="resumeContent" placeholder="Start writing your resume here..."></textarea>
+    <p id="wordScope">Recommended length: 300–700 words.</p>
+  </section>
+
+  <section class="panel" id="resume-analytics-panel">
+    <h2>Resume Content Analysis</h2>
+    <ul>
+      <li><strong>Words:</strong> <span id="wordCount">0</span></li>
+      <li><strong>Characters:</strong> <span id="charCount">0</span></li>
+      <li><strong>Letters:</strong> <span id="letterCount">0</span></li>
+      <li><strong>Paragraphs:</strong> <span id="paragraphCount">0</span></li>
+      <li><strong>Estimated Reading Time:</strong> <span id="readingTime">0 minutes</span></li>
+    </ul>
+    <p id="wordScope">Recommended length: 300–700 words.</p>
+    <p id="lengthWarning" aria-live="assertive" style="color:#b54747;font-weight:600;display:none;"></p>
+    <p id="lastEdited" style="color:#333;font-weight:600;">Last Edited: never</p>
+  </section>
+
+  <section class="panel" id="skills-panel">
+    <h2>Skills</h2>
+    <div class="skill-input-row">
+      <input id="skillInput" type="text" placeholder="Enter skill (e.g., Java)" aria-label="Skill name" />
+      <button id="addSkillBtn" type="button">Add Skill</button>
+    </div>
+    <p id="skillWarning" aria-live="polite" style="color: #b54747; font-weight: 600; display: none;"></p>
+    <ul id="skillsList"></ul>
+  </section>
+
+  <p id="output"></p>
+
+  <script src="script.js"></script>
+
+  <script>
+    function inlineHello() {
+      document.getElementById('output').textContent = 'Hello from inline JavaScript!';
+      console.log('inlineHello() called');
+    }
+  </script>
+</body>
+</html>
